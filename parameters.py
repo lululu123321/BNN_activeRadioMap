@@ -1,0 +1,28 @@
+BATCH_SIZE = 2048 #8
+INPUT_DIM = 4
+EMBEDDING_DIM = 128
+SAMPLE_SIZE = 300
+K_SIZE = 20
+BUDGET_RANGE = (1.5, 1.7)
+# BUDGET_RANGE = (2, 2.5)
+SAMPLE_LENGTH = 0.0001
+
+ADAPTIVE_AREA = True
+ADAPTIVE_TH = 0.4
+
+USE_GPU = False
+USE_GPU_GLOBAL = True
+CUDA_DEVICE = [0, 1, 2, 3]
+NUM_META_AGENT = 24 #6
+LR = 1e-4
+GAMMA = 1
+DECAY_STEP = 32
+SUMMARY_WINDOW = 1
+FOLDER_NAME = 'ipp_batch_2048_BNN_muilti_scenario_muilti_tx'
+model_path = f'model/{FOLDER_NAME}'
+train_path = f'train/{FOLDER_NAME}'
+gifs_path = f'gifs/{FOLDER_NAME}'
+LOAD_MODEL = False
+SAVE_IMG_GAP = 0
+
+TESTPATH = f"test"
